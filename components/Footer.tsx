@@ -1,7 +1,5 @@
-import { useMemo } from "react";
-
 function Footer() {
-  const year = useMemo(() => new Date().getFullYear(), []);
+  const year = new Date().getFullYear();
 
   return (
     <footer className="relative py-10 backdrop-blur">

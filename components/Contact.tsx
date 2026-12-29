@@ -2,17 +2,7 @@
 
 import { motion } from "motion/react";
 import ContactForm from "./ContactForm";
-import { Playfair_Display, DM_Sans } from "next/font/google";
-
-const playfair = Playfair_Display({
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
-});
-
-const dmSans = DM_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-});
+import { dmSans, playfair } from "@/utils/fonts";
 
 function Contact() {
   return (

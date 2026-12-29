@@ -1,10 +1,7 @@
 import type { Metadata } from "next";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import "./globals.css";
-import { Roboto, Staatliches } from "next/font/google";
-import BackgroundAnimation from "./BackgroundAnimation";
-
-const roboto = Roboto({ subsets: ["latin"], weight: "400" });
+import { dmSans, playfair } from "@/utils/fonts";
 
 export const metadata: Metadata = {
   title: "Anna Kahrs",
@@ -40,9 +37,8 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={roboto.className}>
-        {/* <BackgroundAnimation /> */}
-        <main className="content">{children}</main>
+      <body className={`${dmSans.className} ${playfair.variable}`}>
+        <div className="content">{children}</div>
       </body>
       <GoogleAnalytics gaId="G-QRZ16VQ70B" />
     </html>

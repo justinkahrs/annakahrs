@@ -1,0 +1,10 @@
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 48px; padding: 12px 18px; border: 1px solid #18181b; border-radius: 10px; font-family: inherit; font-size: 14px; font-weight: 500; line-height: 1.5; text-decoration: none; cursor: pointer; transition: background 150ms, color 150ms; }
+.primary { background: #18181b; color: #fff; }
+.primary:hover { background: #343438; }
+.secondary { background: transparent; color: #18181b; }
+.secondary:hover { background: #18181b0d; }
+.icon { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 0; border-radius: 10px; color: inherit; background: transparent; cursor: pointer; }
+.icon:hover { background: #18181b0d; }
+.button:focus-visible, .icon:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+.button:disabled { opacity: .6; cursor: not-allowed; }
+@media (prefers-reduced-motion: reduce) { .button { transition: none; } }

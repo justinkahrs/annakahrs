@@ -19,7 +19,7 @@ export default function OpenGraphImage() {
           display: "flex",
           position: "relative",
           overflow: "hidden",
-          background: "#f1edff",
+          background: "#f8f5eb",
           color: "#18181b",
           fontFamily: "Roboto, Arial, sans-serif",
         }}
@@ -29,7 +29,7 @@ export default function OpenGraphImage() {
             position: "absolute",
             inset: 0,
             background:
-              "radial-gradient(92% 56% at 50% 100%, rgba(255,94,64,0.22), rgba(255,94,64,0.08) 34%, rgba(186,255,231,0.14) 56%, rgba(236,228,251,0.92) 78%, rgba(236,228,251,1) 90%)",
+              "linear-gradient(135deg, #f8f5eb, #f0ebdf)",
           }}
         />
         <div
@@ -37,7 +37,7 @@ export default function OpenGraphImage() {
             position: "absolute",
             inset: 0,
             background:
-              "radial-gradient(50% 32% at 50% 34%, rgba(214,188,255,0.32), rgba(214,188,255,0.08) 58%, transparent 75%)",
+              "radial-gradient(50% 32% at 50% 34%, rgba(234,203,98,0.12), transparent 75%)",
           }}
         />
         <div
@@ -45,7 +45,7 @@ export default function OpenGraphImage() {
             position: "absolute",
             inset: 0,
             background:
-              "linear-gradient(112deg, rgba(171,138,255,0.18) 0%, transparent 24%, transparent 78%, rgba(255,104,73,0.12) 100%)",
+              "linear-gradient(112deg, rgba(248,245,235,0.18), transparent)",
           }}
         />
         <div
@@ -114,7 +114,7 @@ export default function OpenGraphImage() {
                 style={{
                   width: 12,
                   height: 12,
-                  background: "#ff4500",
+                  background: "#253f9a",
                   display: "flex",
                   flexShrink: 0,
                 }}

@@ -5,16 +5,8 @@ excerpt: >-
   A clear guide to the difference between URL sitemaps and visual sitemaps, when
   to use each, and why both matter in information architecture.
 category: Information Architecture
-image: /blog/url-vs-visual-sitemaps/san-jose-electric-light-tower.jpg
-imageAlt: >-
-  San Jose Electric Light Tower. Old book illustration selected to complement
-  the post "Innovation".
-imageSource: >-
-  https://www.oldbookillustrations.com/illustrations/san-jose-electric-reflector/
-imageCitation: >-
-  "San Jose Electric Light Tower", by Unknown, in Les nouvelles conquêtes de la
-  science, vol. 1, Wood Engraving, via Old Book Illustrations. Source:
-  https://www.oldbookillustrations.com/illustrations/san-jose-electric-reflector/
+image: /blog/artworks/url-vs-visual-sitemaps.png
+imageAlt: ''
 ---
 
 A clear guide to the difference between URL sitemaps and visual sitemaps, when to use each, and why both matter in information architecture.

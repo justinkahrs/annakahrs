@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import buttons from "./Button.module.css";
 
 function ContactForm() {
   const [status, setStatus] = useState<
@@ -139,15 +140,11 @@ function ContactForm() {
           </div>
 
           <div className="flex flex-col gap-2 sm:col-span-2">
-            {/* SINGLE SECONDARY BUTTON — MATCHES HOME.TSX */}
             <div className="mt-12 flex justify-center">
               <button
                 type="submit"
                 disabled={!isFormValid}
-                className="rounded-xl bg-zinc-900 px-4 py-2.5
-                    text-sm font-semibold text-white
-                    hover:bg-zinc-800 cursor-pointer shadow-lg shadow-zinc-900/10
-                    disabled:opacity-60 disabled:cursor-not-allowed"
+                className={`${buttons.button} ${buttons.primary}`}
               >
                 Send Message
               </button>

@@ -4,15 +4,16 @@
 }
 
 :root {
-  --background: #f1edff;
+  --background: #f8f5eb;
   --foreground: #18181b;
 
-  --accent: #ff4500;
+  --accent: #253f9a;
   --highlight: var(--accent);
 
-  --surface: #f1edff;
-  --surface-soft: #f1edff;
-  --project-bg: #020b1f;
+  --surface: #f0ebdf;
+  --surface-soft: #fffaf0;
+  --project-bg: var(--background);
+  --muted: #625d53;
 
   --primary: #18181b;
   --primary-hover: #27272a;

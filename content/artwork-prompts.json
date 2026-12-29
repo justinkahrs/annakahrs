@@ -1,0 +1,36 @@
+{
+  "method": "Built-in image generation",
+  "style": "Original abstract pointillism in warm ivory, cobalt, mustard, coral, and charcoal.",
+  "artworks": [
+    {
+      "slug": "ai-prototyping-changing-ux-faster-than-process",
+      "source": "/Users/annakahrs/projects/annakahrs/generated_images/exec-df96e9a4-725e-413a-84fc-7b9c3e045ee2.png",
+      "destination": "public/blog/artworks/ai-prototyping-changing-ux-faster-than-process.png",
+      "prompt": "Create one original abstract pointillism editorial artwork for a UX designer's blog. Landscape 3:2 composition. Warm ivory paper background #f8f5eb with finely stippled individual ink dots in cobalt #253f9a, mustard #eacb62, coral #f3ac95, and a little charcoal #18181b. Tactile printmaking texture, elegant playful geometry, distinctive composition, generous breathing room. Flat artwork filling the canvas, no frame, no mockup, no text, no letters, no logos, no figures, no historical or archival illustration. This is decorative art, not an explanatory diagram. Composition: an energetic broad cobalt ribbon of dots curls across a dense mustard rectangular field, with a smaller coral cloud crossing the boundary. A sense of motion meeting structure; dot density varies from crisp to airy. One cohesive artwork."
+    },
+    {
+      "slug": "url-vs-visual-sitemaps",
+      "source": "/Users/annakahrs/projects/annakahrs/generated_images/exec-e7bfb565-0ff2-4ae4-9573-f089e2d732ee.png",
+      "destination": "public/blog/artworks/url-vs-visual-sitemaps.png",
+      "prompt": "Create one original abstract pointillism editorial artwork for a UX designer's blog. Landscape 3:2 composition. Warm ivory paper background #f8f5eb with finely stippled individual ink dots in cobalt #253f9a, mustard #eacb62, coral #f3ac95, and a little charcoal #18181b. Tactile printmaking texture, elegant playful geometry, distinctive composition, generous breathing room. Flat artwork filling the canvas, no frame, no mockup, no text, no letters, no logos, no figures, no historical or archival illustration. This is decorative art, not an explanatory diagram. Composition: nested irregular rectangular contours built from tiny cobalt dots, interrupted by a mustard semicircle and small coral fields. A playful abstract suggestion of routes and layers seen from above. Asymmetric and spacious; no map labels or arrows. One cohesive artwork."
+    },
+    {
+      "slug": "intertwingled",
+      "source": "/Users/annakahrs/projects/annakahrs/generated_images/exec-5645798c-037b-4e76-99e9-ae88289537b9.png",
+      "destination": "public/blog/artworks/intertwingled.png",
+      "prompt": "Create one original abstract pointillism editorial artwork for a UX designer's blog. Landscape 3:2 composition. Warm ivory paper background #f8f5eb with finely stippled individual ink dots in cobalt #253f9a, mustard #eacb62, coral #f3ac95, and a little charcoal #18181b. Tactile printmaking texture, elegant playful geometry, distinctive composition, generous breathing room. Flat artwork filling the canvas, no frame, no mockup, no text, no letters, no logos, no figures, no historical or archival illustration. This is decorative art, not an explanatory diagram. Composition: three wide looping bands formed entirely from stippled ink dots intertwine in an off-center knot. Cobalt, mustard and coral overlap with visible individual dots; sparse charcoal flecks. Airy ivory negative space inside and around the loops. One cohesive artwork."
+    },
+    {
+      "slug": "survey-design-problem",
+      "source": "/Users/annakahrs/projects/annakahrs/generated_images/exec-5251bf93-ffd3-472f-b021-2b0c7f7835cc.png",
+      "destination": "public/blog/artworks/survey-design-problem.png",
+      "prompt": "Create one original abstract pointillism editorial artwork for a UX designer's blog. Landscape 3:2 composition. Warm ivory paper background #f8f5eb with finely stippled individual ink dots in cobalt #253f9a, mustard #eacb62, coral #f3ac95, and a little charcoal #18181b. Tactile printmaking texture, elegant playful geometry, distinctive composition, generous breathing room. Flat artwork filling the canvas, no frame, no mockup, no text, no letters, no logos, no figures, no historical or archival illustration. This is decorative art, not an explanatory diagram. Composition: a field of scattered cobalt and charcoal dots gathers into several sharply bounded geometric islands, balanced by a coral oval and mustard angular wedge. Varied dot densities and a deliberately unexpected gap between two forms. An engaging minimal abstract composition, not a chart. One cohesive artwork."
+    },
+    {
+      "slug": "did-ai-build-the-right-thing",
+      "source": "/Users/annakahrs/projects/annakahrs/generated_images/exec-dbb94508-b6f8-4bb3-a20d-a7813b749c59.png",
+      "destination": "public/blog/artworks/did-ai-build-the-right-thing.png",
+      "prompt": "Create one original abstract pointillism editorial artwork for a UX blog post about shifting attention from producing an AI-built interface to judging whether it solves the right problem. Landscape 3:2 composition. Warm ivory paper #f8f5eb; finely stippled individual dots in cobalt #253f9a, mustard #eacb62, coral #f3ac95, and sparse charcoal. A dense orderly field of small cobalt rectangles occupies one side; a large open ivory aperture cuts across the field, edged by an offset mustard dotted contour and a coral arc. A contrast between a polished structure and a deliberate space for questioning it. Tactile printmaking texture, elegant asymmetric geometry, generous breathing room. Decorative abstract art, not a literal UI, diagram, robot, brain, or AI sparkle icon. No text, letters, logos, watermark, frame, or mockup."
+    }
+  ]
+}

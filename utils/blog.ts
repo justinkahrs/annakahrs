@@ -11,8 +11,6 @@ export interface PostMetadata {
   slug: string;
   image?: string;
   imageAlt?: string;
-  imageSource?: string;
-  imageCitation?: string;
   category?: string;
 }
 
